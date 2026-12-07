@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-05",
-  "composite_score": 75.4,
+  "date": "2026-12-06",
+  "composite_score": 68.9,
   "verdict": "BUY",
   "sell_composite": 0.0,
   "sell_verdict": "LOW",
-  "spectrum_pos": 87.7,
+  "spectrum_pos": 84.5,
   "spectrum_verdict": "BUY",
   "strong_buy_cutoff": 88.0,
   "signals": {
     "mvrv_zscore": {
       "display_name": "MVRV Z-Score",
-      "raw": -1.0889704260558892,
+      "raw": -0.9838305638170901,
       "score": 50,
       "sell_score": 0,
       "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     },
     "ma_200w": {
       "display_name": "200-Week MA",
-      "raw": 0.5171264005408405,
+      "raw": 0.5601723709937033,
       "score": 100,
       "sell_score": 0,
       "status": "buy",
       "cadence": "daily",
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     },
     "monthly_rsi": {
       "display_name": "Monthly RSI",
@@ -37,30 +37,30 @@
     },
     "eth_btc_ratio": {
       "display_name": "ETH/BTC Ratio",
-      "raw": -0.5076344126674506,
+      "raw": -0.5057144201588147,
       "score": 50,
       "sell_score": 0,
       "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     },
     "mayer_multiple": {
       "display_name": "Mayer Multiple",
-      "raw": 0.6355591928697567,
-      "score": 100,
+      "raw": 0.6895729810091633,
+      "score": 50,
       "sell_score": 0,
-      "status": "buy",
+      "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     },
     "fear_greed": {
       "display_name": "Fear & Greed",
-      "raw": 9.0,
+      "raw": 8.0,
       "score": 100,
       "sell_score": 0,
       "status": "buy",
       "cadence": "daily",
-      "as_of": "2026-12-05"
+      "as_of": "2026-12-06"
     }
   },
   "weights": {
