@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "composite_score": 66.2,
   "verdict": "BUY",
   "sell_composite": 0.0,
@@ -10,21 +10,21 @@
   "signals": {
     "mvrv_zscore": {
       "display_name": "MVRV Z-Score",
-      "raw": -0.4359643518605565,
+      "raw": -0.42441497214232843,
       "score": 50,
       "sell_score": 0,
       "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-07"
     },
     "ma_200w": {
       "display_name": "200-Week MA",
-      "raw": 0.6766967861895905,
+      "raw": 0.6961959433468635,
       "score": 100,
       "sell_score": 0,
       "status": "buy",
       "cadence": "daily",
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-07"
     },
     "monthly_rsi": {
       "display_name": "Monthly RSI",
@@ -37,30 +37,30 @@
     },
     "pi_cycle": {
       "display_name": "Pi Cycle",
-      "raw": 0.5125274494441261,
+      "raw": 0.5122968945948508,
       "score": 100,
       "sell_score": 0,
       "status": "buy",
       "cadence": "daily",
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-07"
     },
     "puell": {
       "display_name": "Puell Multiple",
-      "raw": 0.6244788759528026,
+      "raw": 0.5943584824549457,
       "score": 50,
       "sell_score": 0,
       "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-07"
     },
     "fear_greed": {
       "display_name": "Fear & Greed",
-      "raw": 8.0,
+      "raw": 6.0,
       "score": 100,
       "sell_score": 0,
       "status": "buy",
       "cadence": "daily",
-      "as_of": "2026-12-06"
+      "as_of": "2026-12-07"
     }
   },
   "weights": {
