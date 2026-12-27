@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "composite_score": 66.2,
   "verdict": "BUY",
   "sell_composite": 0.0,
@@ -10,21 +10,21 @@
   "signals": {
     "mvrv_zscore": {
       "display_name": "MVRV Z-Score",
-      "raw": -0.38825082579606846,
+      "raw": -0.3933591107222676,
       "score": 50,
       "sell_score": 0,
       "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-25"
+      "as_of": "2026-12-26"
     },
     "ma_200w": {
       "display_name": "200-Week MA",
-      "raw": 0.7252399060060785,
+      "raw": 0.7159747193082927,
       "score": 100,
       "sell_score": 0,
       "status": "buy",
       "cadence": "daily",
-      "as_of": "2026-12-25"
+      "as_of": "2026-12-26"
     },
     "monthly_rsi": {
       "display_name": "Monthly RSI",
@@ -37,12 +37,12 @@
     },
     "pi_cycle": {
       "display_name": "Pi Cycle",
-      "raw": 0.4928585614186179,
+      "raw": 0.4917047101034458,
       "score": 100,
       "sell_score": 0,
       "status": "buy",
       "cadence": "daily",
-      "as_of": "2026-12-25"
+      "as_of": "2026-12-26"
     },
     "puell": {
       "display_name": "Puell Multiple",
