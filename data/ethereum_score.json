@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "composite_score": 68.9,
   "verdict": "BUY",
   "sell_composite": 0.0,
@@ -10,21 +10,21 @@
   "signals": {
     "mvrv_zscore": {
       "display_name": "MVRV Z-Score",
-      "raw": -0.8276923085842632,
+      "raw": -0.8683241756770212,
       "score": 50,
       "sell_score": 0,
       "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     "ma_200w": {
       "display_name": "200-Week MA",
-      "raw": 0.6244820182350524,
+      "raw": 0.6055668979279466,
       "score": 100,
       "sell_score": 0,
       "status": "buy",
       "cadence": "daily",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     "monthly_rsi": {
       "display_name": "Monthly RSI",
@@ -37,21 +37,21 @@
     },
     "eth_btc_ratio": {
       "display_name": "ETH/BTC Ratio",
-      "raw": -0.4401428634022708,
+      "raw": -0.4249902609681888,
       "score": 50,
       "sell_score": 0,
       "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     "mayer_multiple": {
       "display_name": "Mayer Multiple",
-      "raw": 0.7852100336872527,
+      "raw": 0.7618771935785684,
       "score": 50,
       "sell_score": 0,
       "status": "neutral",
       "cadence": "daily",
-      "as_of": "2026-12-31"
+      "as_of": "2027-01-01"
     },
     "fear_greed": {
       "display_name": "Fear & Greed",
